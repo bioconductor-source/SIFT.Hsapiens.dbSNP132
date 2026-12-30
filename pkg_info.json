@@ -1,0 +1,8 @@
+{
+  "filename": "SIFT.Hsapiens.dbSNP132_1.0.2.tar.gz",
+  "maintainer": "Valerie Obenchain <vobencha@fhcrc.org>",
+  "package": "SIFT.Hsapiens.dbSNP132",
+  "source_ver": "src/contrib/SIFT.Hsapiens.dbSNP132_1.0.2.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/SIFT.Hsapiens.dbSNP132_1.0.2.tar.gz",
+  "version": "1.0.2"
+}
